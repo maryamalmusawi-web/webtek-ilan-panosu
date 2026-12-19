@@ -1,0 +1,82 @@
+[
+    {
+        "id": 1,
+        "pozisyon": "Ön Yüz Stajyeri",
+        "firma": "Pikselya Yazılım",
+        "alan": "on-yuz",
+        "tur": "staj",
+        "sehir": "İstanbul"
+    },
+    {
+        "id": 2,
+        "pozisyon": "React Geliştirici",
+        "firma": "Mavikod Teknoloji",
+        "alan": "on-yuz",
+        "tur": "tam-zamanli",
+        "sehir": "Sakarya"
+    },
+    {
+        "id": 3,
+        "pozisyon": "Arka Uç Stajyeri",
+        "firma": "Sunucum Bilişim",
+        "alan": "arka-uc",
+        "tur": "staj",
+        "sehir": "Ankara"
+    },
+    {
+        "id": 4,
+        "pozisyon": "Node.js Geliştirici",
+        "firma": "Kuyruk Yazılım",
+        "alan": "arka-uc",
+        "tur": "tam-zamanli",
+        "sehir": "İzmir"
+    },
+    {
+        "id": 5,
+        "pozisyon": "Veri Analizi Stajyeri",
+        "firma": "Tablo Analitik",
+        "alan": "veri",
+        "tur": "staj",
+        "sehir": "Sakarya"
+    },
+    {
+        "id": 6,
+        "pozisyon": "Veri Bilimci",
+        "firma": "Örüntü Veri",
+        "alan": "veri",
+        "tur": "tam-zamanli",
+        "sehir": "İstanbul"
+    },
+    {
+        "id": 7,
+        "pozisyon": "Sistem Yönetimi Stajyeri",
+        "firma": "Rafsistem Bilişim",
+        "alan": "sistem",
+        "tur": "staj",
+        "sehir": "Kocaeli"
+    },
+    {
+        "id": 8,
+        "pozisyon": "DevOps Mühendisi",
+        "firma": "Bulutkapı Teknoloji",
+        "alan": "sistem",
+        "tur": "tam-zamanli",
+        "sehir": "Ankara"
+    },
+    {
+        "id": 9,
+        "pozisyon": "Makine Öğrenmesi Stajyeri",
+        "firma": "Nöron Lab Yazılım",
+        "alan": "veri",
+        "tur": "staj",
+        "sehir": "Sakarya"
+    },
+    {
+        "id": 10,
+        "pozisyon": "Ağ Güvenliği Stajyeri",
+        "firma": "Kalkan Siber",
+        "alan": "sistem",
+        "tur": "staj",
+        "sehir": "İstanbul"
+    }
+]
