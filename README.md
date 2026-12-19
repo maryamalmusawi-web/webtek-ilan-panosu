@@ -1,6 +1,6 @@
 # Staj ve İş İlanı Panosu
 
-**Ad soyad:** Sarah Almusawi
+**Ad soyad:** Maryam Almusawi
 **Site:** https://maryamalmusawi-web.github.io/webtek-ilan-panosu/
 
 ## Adımlar
