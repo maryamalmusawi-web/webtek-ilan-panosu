@@ -2,6 +2,8 @@ const ADRES = "ilanlar.json";
 
 const liste = document.querySelector("#ilanlar");
 const durumP = document.querySelector("#durum");
+const alanSecim = document.querySelector("#alan");
+const aramaKutusu = document.querySelector("#arama");
 
 let ilanlar = [];
 
@@ -14,7 +16,7 @@ function durum(tur, metin) {
 function ciz(dizi) {
     liste.innerHTML = "";
     if (dizi.length === 0) {
-        durum("bos", "Gösterilecek ilan yok.");
+        durum("bos", "Aramanıza uyan ilan yok.");
         return;
     }
     durum("veri", dizi.length + " ilan gösteriliyor.");
@@ -36,17 +38,32 @@ function ciz(dizi) {
     }
 }
 
+// ---- Süzgeç + arama (filter → map zinciri) ----
+function suz() {
+    const secilenAlan = alanSecim.value;
+    const aranan = aramaKutusu.value.trim().toLocaleLowerCase("tr");
+
+    const sonuc = ilanlar.filter((ilan) => {
+        const alanUyar = secilenAlan === "" || ilan.alan === secilenAlan;
+        const metin = (ilan.pozisyon + " " + ilan.firma).toLocaleLowerCase("tr");
+        const aramaUyar = metin.includes(aranan);
+        return alanUyar && aramaUyar;
+    });
+    ciz(sonuc);
+}
+
+alanSecim.addEventListener("change", suz);
+aramaKutusu.addEventListener("input", suz);
+
 async function baslat() {
     durum("yukleniyor", "İlanlar yükleniyor…");
     try {
         const yanit = await fetch(ADRES);
-        // TAMAMLAYIN 1: yanıt başarılı değilse durum koduyla hata fırlat
         if (!yanit.ok) {
             throw new Error("Sunucu yanıtı: " + yanit.status);
         }
-        // TAMAMLAYIN 2: gövdeyi JSON olarak oku
         ilanlar = await yanit.json();
-        ciz(ilanlar);
+        suz();
     } catch (hata) {
         durum("hata", "İlanlar yüklenemedi: " + hata.message);
     }
